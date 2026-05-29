@@ -5,7 +5,7 @@
 > Jogo de torneio estilo "escolha seu favorito" com monstros do Ragnarok Online (iRO).
 > Disponível em **PT-BR** e **EN** diretamente no jogo.
 
-🎮 **[Jogar agora →](https://mfsouto.github.io/ro-monster-tournament)**
+🎮 **[Jogar agora →](https://MFSouto.github.io/ro-monster-tournament)**
 
 ---
 
